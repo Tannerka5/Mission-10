@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: oklch(0.25 0.05 260);
+  --color-navy-light: oklch(0.35 0.04 260);
+  --color-amber: oklch(0.78 0.16 70);
+  --color-amber-light: oklch(0.92 0.08 70);
+  --color-surface: oklch(0.98 0.005 260);
+  --color-surface-alt: oklch(0.95 0.005 260);
+  --color-text: oklch(0.2 0.02 260);
+  --color-text-muted: oklch(0.5 0.02 260);
+  --font-display: "Outfit", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  margin: 0;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.5s ease-out both;
+}
